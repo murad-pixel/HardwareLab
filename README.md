@@ -57,6 +57,7 @@ Test mechanical keyboards, microphones, and monitor dead pixels directly in your
 │   └── favicon.svg
 └── README.md
 ```
+<img width="1083" height="729" alt="Screenshot From 2026-11-29 21-26-15" src="https://github.com/user-attachments/assets/4df9707c-c648-497f-bb35-9d4f55e2b98c" />
 
 ## Run Locally
 
