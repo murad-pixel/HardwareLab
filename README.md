@@ -81,3 +81,4 @@ http://localhost:8000
 - **Keyboard:** Browsers cannot intercept OS-reserved shortcuts (`Ctrl+W`, `Ctrl+T`, `Alt+F4`, `Win/Meta` combinations) or hardware-level `Fn` keys. Mobile touch keyboards do not emit standard physical key codes.
 - **Microphone:** Requires `https://` or `http://localhost`. Raw audio constraints depend on browser/OS audio driver support.
 - **Dead Pixel:** Visual inspection only; iOS Safari restricts `requestFullscreen`, so a full-viewport overlay fallback is used automatically.
+- https://hardwarelab.netlify.app
